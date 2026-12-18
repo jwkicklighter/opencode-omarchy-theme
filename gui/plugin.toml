@@ -1,0 +1,7 @@
+id = "omarchy"
+name = "Omarchy Theme"
+description = "Follow the system palette in Settings → Appearance → Theme."
+version = "0.1.0"
+contract = "1.15"
+os = ["linux"]
+capabilities = ["process"]

@@ -1,0 +1,11 @@
+{
+  "name": "opencode-omarchy-theme",
+  "version": "0.1.0",
+  "description": "Follow the active Omarchy theme in OpenCode Desktop",
+  "license": "MIT",
+  "repository": "github:jwkicklighter/opencode-omarchy-theme",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": ["gui"]
+}
